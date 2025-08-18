@@ -1,0 +1,16 @@
+{
+    "extensions":[
+        {
+            "github_repository_url": "https://github.com/bcc-code/directus-schema-sync",
+            "npm_url" : "https://www.npmjs.com/package/directus-extension-schema-sync",
+            "extension_type" : "module",
+            "directus_version" : "^11.0.0 || ^10.0.0"
+        },
+        {
+            "github_repository_url": "https://github.com/formfcw/directus-extension-flexible-editor",
+            "npm_url" : "https://www.npmjs.com/package/directus-extension-flexible-editor",
+            "extension_type" : "module",
+            "directus_version" : "^11.0.0 || ^10.0.0"
+        }
+    ]
+}
